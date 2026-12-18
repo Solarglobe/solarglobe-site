@@ -69,7 +69,13 @@
     .sg-cgv-article p+p{margin-top:.85rem}
     .sg-cgv-article .cgv-garanties{min-width:0;margin:1rem 0;padding:1rem;border:1px solid currentColor;box-decoration-break:clone}
     .sg-cgv-article .sg-cgv-annexe-fields li{margin-block:1.1rem}
-    @media print{.sg-cgv-article a[href^="http"]::after{content:none!important}}
+    @media print{
+      #sg-consent-banner,#sg-consent-dialog,#sg-consent-manage{display:none!important}
+      .sg-cgv-article a[href^="http"]::after{content:none!important}
+      #article-13{break-inside:auto;page-break-inside:auto}
+      #annexe-retractation{break-before:page;page-break-before:always}
+      #annexe-retractation p:nth-of-type(n+3):nth-of-type(-n+8){padding-bottom:8mm}
+    }
   </style>
 </head>
 <body class="bg-black text-white sg-editorial sg-cgv-page">
